@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Rami Boulfissane | Social Links</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    min-height: 100vh;
+    background:
+        radial-gradient(circle at 50% 15%, #243d5b, transparent 45%),
+        linear-gradient(135deg, #080d16, #101c2c, #080d16);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 35px 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 430px;
+    text-align: center;
+    animation: apparition 1s ease;
+}
+
+@keyframes apparition {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.profile {
+    margin-bottom: 32px;
+}
+
+.profile img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid #65baff;
+    padding: 5px;
+    box-shadow: 0 0 30px #318bce66;
+}
+
+.profile h1 {
+    font-size: 28px;
+    margin-top: 20px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.profile p {
+    color: #aab9ca;
+    font-size: 13px;
+    margin-top: 9px;
+    letter-spacing: 2px;
+}
+
+.social-links {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.social-links a {
+    text-decoration: none;
+    color: white;
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.13);
+    padding: 17px 20px;
+    border-radius: 14px;
+    font-size: 15px;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 13px;
+    transition: all 0.3s ease;
+    backdrop-filter: blur(12px);
+}
+
+.social-links a:hover {
+    transform: translateY(-4px);
+    background: #268bd2;
+    border-color: #69c2ff;
+    box-shadow: 0 8px 25px #268bd255;
+}
+
+.social-links img {
+    width: 23px;
+    height: 23px;
+    object-fit: contain;
+}
+
+.footer {
+    margin-top: 35px;
+    color: #718198;
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+.footer span {
+    color: #63baff;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- PHOTO DE PROFIL -->
+    <div class="profile">
+
+        <img src="profile.jpg" alt="Photo de Rami">
+
+        <h1>Rami Boulfissane</h1>
+
+        <p>WELCOME TO MY WORLD ✦</p>
+
+    </div>
+
+    <!-- MES RESEAUX SOCIAUX -->
+    <div class="social-links">
+
+        <!-- INSTAGRAM -->
+        <a href="https://www.instagram.com/bou_rami.10/"
+           target="_blank" rel="noopener noreferrer">
+            <img src="https://cdn.simpleicons.org/instagram/FFFFFF" alt="">
+            Instagram
+        </a>
+
+        <!-- SNAPCHAT -->
+        <a href="https://snapchat.com/t/W3ohN1g8"
+           target="_blank" rel="noopener noreferrer">
+            <img src="https://cdn.simpleicons.org/snapchat/FFFFFF" alt="">
+            Snapchat
+        </a>
+
+        <!-- TIKTOK -->
+        <a href="https://www.tiktok.com/@rami.bou10"
+           target="_blank" rel="noopener noreferrer">
+            <img src="https://cdn.simpleicons.org/tiktok/FFFFFF" alt="">
+            TikTok
+        </a>
+
+        <!-- LINKEDIN -->
+        <a href="https://www.linkedin.com/"
+           target="_blank" rel="noopener noreferrer">
+            <img src="https://cdn.simpleicons.org/linkedin/FFFFFF" alt="">
+            LinkedIn
+        </a>
+
+        <!-- GMAIL -->
+        <a href="mailto:ramiboulfi64@gmail.com">
+            <img src="https://cdn.simpleicons.org/gmail/FFFFFF" alt="">
+            Gmail
+        </a>
+
+    </div>
+
+    <!-- FOOTER -->
+    <div class="footer">
+        © 2026 <span>RAMI BOULFISSANE</span>
+        · ALL RIGHTS RESERVED
+    </div>
+
+</div>
+
+</body>
+</html>
